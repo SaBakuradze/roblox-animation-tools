@@ -69,3 +69,8 @@ fast? Which part is weakest? Anything clipping, stiff or snapping? What should i
 - The checks catch broken poses, not boring ones.
 
 Mocap credits, which your game may need to include: [CREDITS.md](CREDITS.md).
+
+## License
+Free to use, change and share, including for games that make money. Rigs and animations you make with it are yours, and
+you can sell them. You can't sell the tool itself, renamed or not, and copies must keep the [LICENSE](LICENSE) file
+(MIT with the Commons Clause). The walk, run and idle examples have their own rule: see [CREDITS.md](CREDITS.md).
